@@ -18,7 +18,7 @@ exp_cache.py — проверка гипотезы о переиспользов
   C1  пациент A, СТАБИЛЬНОЕ-ВПЕРЁД          → базовая линия нового порядка
   C2  пациент B, СТАБИЛЬНОЕ-ВПЕРЁД          → сколько переиспользовано теперь
 
-Запуск: python exp_cache.py [--model medgemma1.5]
+Запуск: python exp_cache.py [--model medgemma2:26b]
 """
 from __future__ import annotations
 
@@ -82,7 +82,7 @@ def call(model, messages, label):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default="medgemma1.5")
+    ap.add_argument("--model", default="medgemma2:26b")
     ap.add_argument("--a", default="S01_high_responder_ohss")
     ap.add_argument("--b", default="S12_obese_high_reserve_dose")
     args = ap.parse_args()

@@ -29,7 +29,7 @@ import requests
 # ──────────────────────────────────────────────────────────────────────────
 from src.local_network import local_ollama_host
 OLLAMA_HOST = local_ollama_host(os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434"))
-MEDGEMMA    = os.environ.get("DT_LLM_NARRATOR", "medgemma1.5")  # Tier 0
+MEDGEMMA    = os.environ.get("DT_LLM_NARRATOR", "medgemma2:26b")  # Tier 0
 GEMMA4      = os.environ.get("DT_LLM_AGENT", "gemma4")          # Tier 2
 
 # Таймауты — переопределяются переменными окружения для медленных CPU.
@@ -975,7 +975,7 @@ def health_check() -> bool:
 def list_models() -> List[str]:
     """Возвращает список моделей, загруженных в локальный Ollama.
 
-    Пример: ['medgemma1.5', 'gemma4:27b', 'gemma3:12b', ...]
+    Пример: ['medgemma2:26b', 'gemma4:27b', 'gemma3:12b', ...]
     Пустой список если Ollama недоступна.
     """
     try:
@@ -1076,7 +1076,7 @@ _TIMEOUT_MSG = (
     "Модель не успела ответить за {sec} с. Ollama работает — не хватило времени. "
     "На CPU это обычная ситуация для больших моделей: полный нарратив 12B "
     "занимает ~19 минут. Что можно сделать: выбрать стиль «concise», взять "
-    "модель полегче (medgemma1.5) или поднять DT_LLM_TIMEOUT_READ."
+    "более быструю на CPU модель (medgemma2:26b, MoE ~4B активных) или поднять DT_LLM_TIMEOUT_READ."
 )
 
 # Результат последней проверки достоверности — чтобы UI/батч мог показать

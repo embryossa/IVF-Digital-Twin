@@ -2,6 +2,14 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed — local narrator
+- Default MedGemma narrator is now **MedGemma 2** (`medgemma2:26b`, MoE with
+  ~4B active parameters; needs Ollama 0.40.20 or later) instead of
+  `medgemma1.5`. Override with `DT_LLM_NARRATOR`. The model picker still lists
+  every model installed in Ollama.
+
 ## [7.1.0] — 2026-09-20
 
 Computation logic of the 7.1 clinic build. The Streamlit interface keeps its
