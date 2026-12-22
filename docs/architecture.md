@@ -194,7 +194,9 @@ LAYER 6 — GAT
 ────────────────────────────────────────────
 Features from the transfer view with the training contract (afc column =
 follicles at puncture, transferred = 1, frozen = max(Good−1, 0),
-good_blast_rate = Good/2PN, training KPIScore, PRAI = KAT).
+good_blast_rate = Good/2PN, training KPIScore). The checkpoint uses these 18
+features only; the KAT probability is not a node feature.
+Graph: 16,056 development cycles, similarity >= 0.72, up to 6 neighbours per node.
 Exact top-k cosine graph (float64, deterministic ties); training neighbours
 cached. Output: gnn_prob and ensemble_prob = w·GNN + (1−w)·KAT, w from the
 model bundle (default 0.35).

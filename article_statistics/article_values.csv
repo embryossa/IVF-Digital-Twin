@@ -1,0 +1,908 @@
+﻿id,where,printed,tolerance
+AD.dt.pooled,Table 2,0.640 (0.606–0.674),0.012
+AD.dt.within,Table 2,0.561 (0.524–0.599),0.012
+AD.dt.gap,Table 2,+0.079,0
+AD.sim_cycle.pooled,Table 2,0.627 (0.595–0.661),0.012
+AD.sim_cycle.within,Table 2,0.554 (0.516–0.591),0.012
+AD.sim_cycle.gap,Table 2,+0.073,0
+AD.sim_transfer.pooled,Table 2,0.605 (0.571–0.640),0.012
+AD.sim_transfer.within,Table 2,0.557 (0.518–0.594),0.012
+AD.sim_transfer.gap,Table 2,+0.048,0
+AD.kat.pooled,Table 2,0.647 (0.613–0.680),0.012
+AD.kat.within,Table 2,0.562 (0.525–0.601),0.012
+AD.kat.gap,Table 2,+0.084,0
+AD.ft.pooled,Table 2,0.644 (0.610–0.677),0.012
+AD.ft.within,Table 2,0.561 (0.523–0.599),0.012
+AD.ft.gap,Table 2,+0.083,0
+AD.kan.pooled,Table 2,0.627 (0.594–0.661),0.012
+AD.kan.within,Table 2,0.549 (0.513–0.585),0.012
+AD.kan.gap,Table 2,+0.078,0
+AD.tabpfn.pooled,Table 2,0.628 (0.596–0.663),0.012
+AD.tabpfn.within,Table 2,0.551 (0.513–0.588),0.012
+AD.tabpfn.gap,Table 2,+0.077,0
+AD.graph.pooled,Table 2,0.535 (0.478–0.590),0.012
+AD.graph.within,Table 2,0.527 (0.469–0.583),0.012
+AD.graph.gap,Table 2,+0.008,0
+AD.diffusion.pooled,Table 2,0.608 (0.573–0.642),0.012
+AD.diffusion.within,Table 2,0.499 (0.462–0.537),0.012
+AD.diffusion.gap,Table 2,+0.108,0
+AD.laya.pooled,Table 2,0.572 (0.538–0.608),0.012
+AD.laya.within,Table 2,0.553 (0.516–0.588),0.012
+AD.laya.gap,Table 2,+0.019,0
+AD.dt.pooled,Table S19A,0.640 (0.606 to 0.674),0.012
+AD.dt.within,Table S19A,0.561 (0.524 to 0.599),0.012
+AD.dt.brier,Table S19A,0.2424 (0.2324 to 0.2522),0.012
+AD.sim_cycle.pooled,Table S19A,0.627 (0.595 to 0.661),0.012
+AD.sim_cycle.within,Table S19A,0.554 (0.516 to 0.591),0.012
+AD.sim_cycle.brier,Table S19A,0.2772 (0.2604 to 0.2942),0.012
+AD.sim_transfer.pooled,Table S19A,0.605 (0.571 to 0.640),0.012
+AD.sim_transfer.within,Table S19A,0.557 (0.518 to 0.594),0.012
+AD.sim_transfer.brier,Table S19A,0.2467 (0.2389 to 0.2549),0.012
+AD.kat.pooled,Table S19A,0.647 (0.613 to 0.680),0.012
+AD.kat.within,Table S19A,0.562 (0.525 to 0.601),0.012
+AD.kat.brier,Table S19A,0.2421 (0.2313 to 0.2529),0.012
+AD.ft.pooled,Table S19A,0.644 (0.610 to 0.677),0.012
+AD.ft.within,Table S19A,0.561 (0.523 to 0.599),0.012
+AD.ft.brier,Table S19A,0.2443 (0.2333 to 0.2555),0.012
+AD.kan.pooled,Table S19A,0.627 (0.594 to 0.661),0.012
+AD.kan.within,Table S19A,0.549 (0.513 to 0.585),0.012
+AD.kan.brier,Table S19A,0.2569 (0.2494 to 0.2641),0.012
+AD.tabpfn.pooled,Table S19A,0.628 (0.596 to 0.663),0.012
+AD.tabpfn.within,Table S19A,0.551 (0.513 to 0.588),0.012
+AD.tabpfn.brier,Table S19A,0.2467 (0.2369 to 0.2562),0.012
+AD.graph.pooled,Table S19A,0.535 (0.478 to 0.590),0.012
+AD.graph.within,Table S19A,0.527 (0.469 to 0.583),0.012
+AD.graph.brier,Table S19A,0.2943 (0.2732 to 0.3157),0.012
+AD.diffusion.pooled,Table S19A,0.608 (0.573 to 0.642),0.012
+AD.diffusion.within,Table S19A,0.499 (0.462 to 0.537),0.012
+AD.diffusion.brier,Table S19A,0.2500 (0.2423 to 0.2581),0.012
+AD.laya.pooled,Table S19A,0.572 (0.538 to 0.608),0.012
+AD.laya.within,Table S19A,0.553 (0.516 to 0.588),0.012
+AD.laya.brier,Table S19A,0.2534 (0.2456 to 0.2614),0.012
+AD.laya_fields.pooled,Table S19A,0.490 (0.456 to 0.524),0.012
+AD.laya_fields.within,Table S19A,0.537 (0.502 to 0.574),0.012
+AD.laya_fields.brier,Table S19A,0.2866 (0.2765 to 0.2962),0.012
+AD.laya_unknown.pooled,Table S19A,0.503 (0.467 to 0.537),0.012
+AD.laya_unknown.within,Table S19A,0.527 (0.490 to 0.565),0.012
+AD.laya_unknown.brier,Table S19A,0.2697 (0.2613 to 0.2778),0.012
+AD.refit_lr.pooled,Table S19A,0.653 (0.620 to 0.687),0.012
+AD.refit_lr.within,Table S19A,0.519 (0.482 to 0.556),0.012
+AD.refit_lr.brier,Table S19A,0.2324 (0.2252 to 0.2399),0.012
+AD.refit_gb.pooled,Table S19A,0.655 (0.622 to 0.688),0.012
+AD.refit_gb.within,Table S19A,0.567 (0.529 to 0.604),0.012
+AD.refit_gb.brier,Table S19A,0.2438 (0.2300 to 0.2579),0.012
+AD.center.A.n,Table S19B,423,0
+AD.center.A.events,Table S19B,178,0
+AD.center.A.auc,Table S19B,0.532 (0.475 to 0.586),0.012
+AD.center.A.brier,Table S19B,0.2638 (0.2467 to 0.2819),0.012
+AD.center.A.oe,Table S19B,0.98 (0.86 to 1.09),0.03
+AD.center.B.n,Table S19B,412,0
+AD.center.B.events,Table S19B,289,0
+AD.center.B.auc,Table S19B,0.617 (0.558 to 0.678),0.012
+AD.center.B.brier,Table S19B,0.2141 (0.2001 to 0.2271),0.012
+AD.center.B.oe,Table S19B,1.12 (1.05 to 1.19),0.03
+AD.center.C.n,Table S19B,163,0
+AD.center.C.events,Table S19B,43,0
+AD.center.C.auc,Table S19B,0.505 (0.406 to 0.603),0.012
+AD.center.C.brier,Table S19B,0.2572 (0.2353 to 0.2784),0.012
+AD.center.C.oe,Table S19B,0.56 (0.41 to 0.72),0.03
+AD.center.D.n,Table S19B,28,0
+AD.center.D.events,Table S19B,16,0
+AD.center.D.auc,Table S19B,0.505 (0.267 to 0.740),0.012
+AD.center.D.brier,Table S19B,0.2508 (0.1858 to 0.3194),0.012
+AD.center.D.oe,Table S19B,0.89 (0.63 to 1.19),0.03
+D.kat.auc,Table S19B,0.735 (0.603 to 0.860),0.012
+D.kat.brier,Table S19B,0.2112 (0.1774 to 0.2442),0.012
+D.kat.oe,Table S19B,0.95 (0.69 to 1.20),0.03
+D.graph.auc,Table S19B,0.727 (0.590 to 0.854),0.012
+D.graph.brier,Table S19B,0.2627 (0.2156 to 0.3124),0.012
+D.graph.oe,Table S19B,0.68 (0.49 to 0.85),0.03
+D.diffusion.auc,Table S19B,0.470 (0.325 to 0.623),0.012
+D.diffusion.brier,Table S19B,0.2604 (0.2227 to 0.2964),0.012
+D.diffusion.oe,Table S19B,1.17 (0.82 to 1.50),0.03
+D.sim_transfer.auc,Table S19B,0.746 (0.611 to 0.866),0.012
+D.sim_transfer.brier,Table S19B,0.2421 (0.2018 to 0.2869),0.012
+D.sim_transfer.oe,Table S19B,0.71 (0.51 to 0.89),0.03
+D.layer7.auc,Table S19B,0.761 (0.629 to 0.876),0.012
+D.layer7.brier,Table S19B,0.2146 (0.1864 to 0.2451),0.012
+D.layer7.oe,Table S19B,0.82 (0.60 to 1.03),0.03
+D.dt.auc,Table S19B,0.761 (0.629 to 0.876),0.012
+D.dt.brier,Table S19B,0.2132 (0.1843 to 0.2444),0.012
+D.dt.oe,Table S19B,0.83 (0.60 to 1.04),0.03
+D.retrieval_dt.auc,Table S19B,0.754 (0.620 to 0.870),0.012
+D.retrieval_dt.brier,Table S19B,0.2139 (0.1832 to 0.2453),0.012
+D.retrieval_dt.oe,Table S19B,0.80 (0.58 to 1.00),0.03
+LAYA.laya.auc,Table S19B,0.792 (0.755 to 0.825),0.012
+LAYA.laya.brier,Table S19B,0.1695 (0.1578 to 0.1812),0.012
+LAYA.laya.oe,Table S19B,1.01 (0.92 to 1.11),0.03
+LAYA.kan.auc,Table S19B,0.679 (0.635 to 0.718),0.012
+LAYA.kan.brier,Table S19B,0.2074 (0.1970 to 0.2185),0.012
+LAYA.kan.oe,Table S19B,0.79 (0.71 to 0.88),0.03
+AD.no_graph_match.n,Table S19C,827,0
+AD.no_graph_match.events,Table S19C,471,0
+AD.no_graph_match.within,Table S19C,0.580 (0.539 to 0.620),0.012
+AD.no_graph_match.brier,Table S19C,0.2371 (0.2258 to 0.2481),0.012
+AD.no_context_match.n,Table S19C,942,0
+AD.no_context_match.events,Table S19C,497,0
+AD.no_context_match.within,Table S19C,0.564 (0.525 to 0.605),0.012
+AD.no_context_match.brier,Table S19C,0.2415 (0.2317 to 0.2516),0.012
+AD.no_match.n,Table S19C,757,0
+AD.no_match.events,Table S19C,444,0
+AD.no_match.within,Table S19C,0.587 (0.542 to 0.629),0.012
+AD.no_match.brier,Table S19C,0.2341 (0.2230 to 0.2457),0.012
+AD.no_C.n,Table S19C,863,0
+AD.no_C.events,Table S19C,483,0
+AD.no_C.within,Table S19C,0.572 (0.531 to 0.614),0.012
+AD.no_C.brier,Table S19C,0.2396 (0.2283 to 0.2505),0.012
+AD.A_B.n,Table S19C,835,0
+AD.A_B.events,Table S19C,467,0
+AD.A_B.within,Table S19C,0.574 (0.533 to 0.616),0.012
+AD.A_B.brier,Table S19C,0.2393 (0.2277 to 0.2510),0.012
+AD.no_B_age35.n,Table S19C,662,0
+AD.no_B_age35.events,Table S19C,273,0
+AD.no_B_age35.within,Table S19C,0.530 (0.483 to 0.575),0.012
+SMD.A,Table S19D,0.20 0.47 −0.31 −0.32 −0.40 −0.59 −0.50,0
+SMD.B,Table S19D,−0.11 −0.31 0.49 0.47 0.59 0.36 0.24,0
+SMD.C,Table S19D,−0.01 −0.33 −0.53 −0.45 −0.56 −0.48 −0.39,0
+SMD.D,Table S19D,−1.37 −0.65 0.43 0.38 0.49 −0.11 −0.02,0
+DIS.center.dt,Table S19E,0.0123 (−0.0009 to 0.0255),0
+DIS.center.dt.p,Table S19E,0.0674,0
+DIS.center.tabpfn,Table S19E,0.0305 (0.0105 to 0.0506),0
+DIS.center.tabpfn.p,Table S19E,0.0029,0
+DIS.center.mean,Table S19E,0.0125 (0.0019 to 0.0231),0
+DIS.center.mean.p,Table S19E,0.0206,0
+DIS.mid.dt,Table S19E,0.0138 (−0.0013 to 0.0290),0
+DIS.mid.dt.p,Table S19E,0.0732,0
+DIS.mid.tabpfn,Table S19E,0.0329 (0.0120 to 0.0539),0
+DIS.mid.tabpfn.p,Table S19E,0.0021,0
+DIS.mid.mean,Table S19E,0.0144 (0.0019 to 0.0269),0
+DIS.mid.mean.p,Table S19E,0.0235,0
+DIS.mid2.dt,Table S19E,0.0094 (−0.0061 to 0.0250),0
+DIS.mid2.dt.p,Table S19E,0.2352,0
+DIS.mid2.tabpfn,Table S19E,0.0298 (0.0069 to 0.0527),0
+DIS.mid2.tabpfn.p,Table S19E,0.0109,0
+DIS.mid2.mean,Table S19E,0.0102 (−0.0026 to 0.0230),0
+DIS.mid2.mean.p,Table S19E,0.1183,0
+DIS.center_mid2.dt,Table S19E,−0.0003 (−0.0176 to 0.0170),0
+DIS.center_mid2.dt.p,Table S19E,0.9756,0
+DIS.center_mid2.tabpfn,Table S19E,0.0170 (−0.0029 to 0.0370),0
+DIS.center_mid2.tabpfn.p,Table S19E,0.0947,0
+DIS.center_mid2.mean,Table S19E,−0.0008 (−0.0135 to 0.0120),0
+DIS.center_mid2.mean.p,Table S19E,0.9062,0
+FUSE.E2_blast.published,Table S18,0.6399,0
+FUSE.E2_blast.published.brier,Table S18,0.2252,0
+FUSE.E2_blast.published.oe,Table S18,0.812,0
+FUSE.E2_blast.equal,Table S18,0.6324,0
+FUSE.E2_blast.equal.brier,Table S18,0.2309,0
+FUSE.E2_blast.equal.oe,Table S18,0.779,0
+FUSE.E2_blast.equal.dauc,Table S18,−0.0075 (−0.0205 to 0.0060),0.012
+FUSE.E2_blast.simulation,Table S18,0.5857,0
+FUSE.E2_blast.simulation.brier,Table S18,0.2419,0
+FUSE.E2_blast.simulation.oe,Table S18,0.781,0
+FUSE.E2_blast.simulation.dauc,Table S18,−0.0542 (−0.1092 to 0.0011),0.012
+FUSE.E2_blast.kat,Table S18,0.6515,0
+FUSE.E2_blast.kat.brier,Table S18,0.2195,0
+FUSE.E2_blast.kat.oe,Table S18,0.876,0
+FUSE.E2_blast.kat.dauc,Table S18,+0.0116 (−0.0132 to 0.0393),0.012
+FUSE.E2_blast.graph,Table S18,0.6027,0
+FUSE.E2_blast.graph.brier,Table S18,0.2619,0
+FUSE.E2_blast.graph.oe,Table S18,0.676,0
+FUSE.E2_blast.graph.dauc,Table S18,−0.0373 (−0.0721 to 0.0013),0.012
+FUSE.E2_blast.evidence,Table S18,0.6462,0
+FUSE.E2_blast.evidence.brier,Table S18,0.2240,0
+FUSE.E2_blast.evidence.oe,Table S18,0.818,0
+FUSE.E2_blast.evidence.dauc,Table S18,+0.0062 (−0.0077 to 0.0209),0.012
+FUSE.E2_blast.mean_logit,Table S18,0.6310,0
+FUSE.E2_blast.mean_logit.brier,Table S18,0.2325,0
+FUSE.E2_blast.mean_logit.oe,Table S18,0.774,0
+FUSE.E2_blast.mean_logit.dauc,Table S18,−0.0089 (−0.0250 to 0.0071),0.012
+FUSE.E2_blast.stacking,Table S18,0.6392,0
+FUSE.E2_blast.stacking.brier,Table S18,0.2202,0
+FUSE.E2_blast.stacking.oe,Table S18,1.200,0
+FUSE.E2_blast.stacking.dauc,Table S18,−0.0007 (−0.0054 to 0.0031),0.012
+FUSE.E2_blast.grid.auc,Table S18,0.6159–0.6501,0
+FUSE.E2_blast.grid.brier,Table S18,0.2201–0.2436,0
+FUSE.E2_blast.grid.oe,Table S18,0.725–0.864,0
+FUSE.E2.published,Table S18,0.6993,0
+FUSE.E2.published.brier,Table S18,0.1878,0
+FUSE.E2.published.oe,Table S18,0.782,0
+FUSE.E2.equal,Table S18,0.6921,0
+FUSE.E2.equal.brier,Table S18,0.1938,0
+FUSE.E2.equal.oe,Table S18,0.735,0
+FUSE.E2.equal.dauc,Table S18,−0.0072 (−0.0178 to 0.0030),0.012
+FUSE.E2.kat,Table S18,0.7139,0
+FUSE.E2.kat.brier,Table S18,0.1820,0
+FUSE.E2.kat.oe,Table S18,0.867,0
+FUSE.E2.kat.dauc,Table S18,+0.0146 (−0.0046 to 0.0352),0.012
+FUSE.E2.graph,Table S18,0.6545,0
+FUSE.E2.graph.brier,Table S18,0.2263,0
+FUSE.E2.graph.oe,Table S18,0.617,0
+FUSE.E2.graph.dauc,Table S18,−0.0448 (−0.0744 to −0.0158),0.012
+FUSE.E2.stacking,Table S18,0.6980,0
+FUSE.E2.stacking.brier,Table S18,0.1827,0
+FUSE.E2.stacking.oe,Table S18,1.080,0
+FUSE.E2.stacking.dauc,Table S18,−0.0013 (−0.0048 to 0.0018),0.012
+FUSE.E2.grid.auc,Table S18,0.6767–0.7117,0
+FUSE.E2.grid.brier,Table S18,0.1827–0.2071,0
+FUSE.E2.grid.oe,Table S18,0.673–0.851,0
+FUSE.E1.published,Table S18,0.6257,0
+FUSE.E1.published.brier,Table S18,0.2141,0
+FUSE.E1.published.oe,Table S18,0.698,0
+FUSE.E1.equal,Table S18,0.6200,0
+FUSE.E1.equal.brier,Table S18,0.2203,0
+FUSE.E1.equal.oe,Table S18,0.660,0
+FUSE.E1.equal.dauc,Table S18,−0.0057 (−0.0099 to −0.0016),0.012
+FUSE.E1.kat,Table S18,0.6319,0
+FUSE.E1.kat.brier,Table S18,0.2067,0
+FUSE.E1.kat.oe,Table S18,0.768,0
+FUSE.E1.kat.dauc,Table S18,+0.0062 (−0.0015 to 0.0136),0.012
+FUSE.E1.graph,Table S18,0.6106,0
+FUSE.E1.graph.brier,Table S18,0.2538,0
+FUSE.E1.graph.oe,Table S18,0.564,0
+FUSE.E1.graph.dauc,Table S18,−0.0151 (−0.0286 to −0.0024),0.012
+FUSE.E1.stacking,Table S18,0.6194,0
+FUSE.E1.stacking.brier,Table S18,0.1922,0
+FUSE.E1.stacking.oe,Table S18,1.004,0
+FUSE.E1.stacking.dauc,Table S18,−0.0063 (−0.0118 to −0.0010),0.012
+FUSE.E1.grid.auc,Table S18,0.6098–0.6312,0
+FUSE.E1.grid.brier,Table S18,0.2077–0.2346,0
+FUSE.E1.grid.oe,Table S18,0.610–0.755,0
+E1.eligible.n,Table S20A,1610/439/1529,0
+E2.eligible.n,Table S20A,236/65/225,0
+E1.scored.n,Table S20A,1607/439/1526,0
+E2.scored.n,Table S20A,234/64/223,0
+E1.transfer_view.n,Table S20A,1603/439/1522,0
+E2.transfer_view.n,Table S20A,234/64/223,0
+E1.per_transfer.n,Table S20A,1136/382/1113,0
+E2.per_transfer.n,Table S20A,157/55/157,0
+E1.current.n,Table S20A,471/57/446,0
+E2.current.n,Table S20A,77/9/71,0
+E1.blast.n,Table S20A,1134/382/1111,0
+E2.blast.n,Table S20A,157/55/157,0
+E1.day56.n,Table S20A,952/331/935,0
+E2.day56.n,Table S20A,103/45/103,0
+E1.common.n,Table S20A,1604/438/1523,0
+E2.common.n,Table S20A,234/64/223,0
+E1.common_blast.n,Table S20A,1133/381/1110,0
+E2.common_blast.n,Table S20A,157/55/157,0
+E1.common_day56.n,Table S20A,951/330/934,0
+E2.common_day56.n,Table S20A,103/45/103,0
+E1.day_table,Table S20B,499 347 150 102 471,0
+E2.day_table,Table S20B,72 44 28 8 77,0
+D.dt.auc,Table S20C,0.761 (0.629 to 0.876),0.012
+D.dt.brier,Table S20C,0.2132 (0.1843 to 0.2444),0.012
+D.dt.oe,Table S20C,0.83 (0.60 to 1.04),0.03
+D.transfer_view.auc,Table S20C,0.771 (0.635 to 0.885),0.012
+D.transfer_view.brier,Table S20C,0.2105 (0.1810 to 0.2434),0.012
+D.transfer_view.oe,Table S20C,0.83 (0.61 to 1.06),0.03
+D.transfer_view.n,Table S20C,57,0
+D.transfer_view.events,Table S20C,25,0
+D.no_zero.auc,Table S20C,0.764 (0.631 to 0.880),0.012
+D.no_zero.brier,Table S20C,0.2143 (0.1847 to 0.2465),0.012
+D.no_zero.oe,Table S20C,0.83 (0.61 to 1.06),0.03
+D.no_zero.n,Table S20C,56,0
+D.no_zero.events,Table S20C,25,0
+D.day56.auc,Table S20C,0.756 (0.615 to 0.873),0.012
+D.day56.brier,Table S20C,0.2175 (0.1895 to 0.2493),0.012
+D.day56.oe,Table S20C,0.84 (0.61 to 1.04),0.03
+D.day56.n,Table S20C,55,0
+D.day56.events,Table S20C,25,0
+E1.common.dt.auc,Table S20D,0.640 (0.611 to 0.668),0.012
+E1.common.dt.brier,Table S20D,0.2113 (0.2008 to 0.2223),0.012
+E1.common.dt.oe,Table S20D,0.84 (0.77 to 0.91),0.03
+E1.common.layer7.auc,Table S20D,0.625 (0.595 to 0.654),0.012
+E1.common.layer7.brier,Table S20D,0.2142 (0.2060 to 0.2226),0.012
+E1.common.layer7.oe,Table S20D,0.70 (0.64 to 0.75),0.03
+E1.common.tabpfn.auc,Table S20D,0.632 (0.602 to 0.660),0.012
+E1.common.tabpfn.brier,Table S20D,0.2007 (0.1919 to 0.2099),0.012
+E1.common.tabpfn.oe,Table S20D,0.80 (0.74 to 0.87),0.03
+E1.common.kpi_network.auc,Table S20D,0.638 (0.610 to 0.667),0.012
+E1.common.kpi_network.brier,Table S20D,0.2168 (0.2090 to 0.2252),0.012
+E1.common.kpi_network.oe,Table S20D,0.66 (0.61 to 0.71),0.03
+E1.common.laya.auc,Table S20D,0.618 (0.589 to 0.646),0.012
+E1.common.laya.brier,Table S20D,0.2126 (0.2058 to 0.2194),0.012
+E1.common.laya.oe,Table S20D,0.67 (0.62 to 0.72),0.03
+E1.common_blast.dt.auc,Table S20D,0.549 (0.515 to 0.583),0.012
+E1.common_blast.dt.brier,Table S20D,0.2486 (0.2404 to 0.2572),0.012
+E1.common_blast.dt.oe,Table S20D,0.73 (0.67 to 0.79),0.03
+E1.common_blast.layer7.auc,Table S20D,0.549 (0.515 to 0.583),0.012
+E1.common_blast.layer7.brier,Table S20D,0.2486 (0.2404 to 0.2572),0.012
+E1.common_blast.layer7.oe,Table S20D,0.73 (0.67 to 0.79),0.03
+E1.common_blast.tabpfn.auc,Table S20D,0.551 (0.515 to 0.585),0.012
+E1.common_blast.tabpfn.brier,Table S20D,0.2351 (0.2269 to 0.2435),0.012
+E1.common_blast.tabpfn.oe,Table S20D,0.81 (0.74 to 0.88),0.03
+E1.common_blast.kpi_network.auc,Table S20D,0.550 (0.515 to 0.584),0.012
+E1.common_blast.kpi_network.brier,Table S20D,0.2566 (0.2485 to 0.2649),0.012
+E1.common_blast.kpi_network.oe,Table S20D,0.69 (0.63 to 0.75),0.03
+E1.common_blast.laya.auc,Table S20D,0.528 (0.492 to 0.563),0.012
+E1.common_blast.laya.brier,Table S20D,0.2466 (0.2396 to 0.2536),0.012
+E1.common_blast.laya.oe,Table S20D,0.73 (0.67 to 0.79),0.03
+E1.common_day56.dt.auc,Table S20D,0.535 (0.498 to 0.573),0.012
+E1.common_day56.dt.brier,Table S20D,0.2566 (0.2474 to 0.2657),0.012
+E1.common_day56.dt.oe,Table S20D,0.72 (0.66 to 0.78),0.03
+E1.common_day56.layer7.auc,Table S20D,0.535 (0.498 to 0.573),0.012
+E1.common_day56.layer7.brier,Table S20D,0.2566 (0.2474 to 0.2657),0.012
+E1.common_day56.layer7.oe,Table S20D,0.72 (0.66 to 0.78),0.03
+E1.common_day56.tabpfn.auc,Table S20D,0.540 (0.502 to 0.577),0.012
+E1.common_day56.tabpfn.brier,Table S20D,0.2387 (0.2307 to 0.2471),0.012
+E1.common_day56.tabpfn.oe,Table S20D,0.81 (0.74 to 0.88),0.03
+E1.common_day56.kpi_network.auc,Table S20D,0.541 (0.502 to 0.579),0.012
+E1.common_day56.kpi_network.brier,Table S20D,0.2634 (0.2541 to 0.2726),0.012
+E1.common_day56.kpi_network.oe,Table S20D,0.69 (0.63 to 0.75),0.03
+E1.common_day56.laya.auc,Table S20D,0.515 (0.479 to 0.552),0.012
+E1.common_day56.laya.brier,Table S20D,0.2526 (0.2454 to 0.2599),0.012
+E1.common_day56.laya.oe,Table S20D,0.73 (0.67 to 0.80),0.03
+E2.common.dt.auc,Table S20D,0.702 (0.626 to 0.776),0.012
+E2.common.dt.brier,Table S20D,0.1895 (0.1590 to 0.2212),0.012
+E2.common.dt.oe,Table S20D,0.94 (0.75 to 1.14),0.03
+E2.common.layer7.auc,Table S20D,0.699 (0.618 to 0.772),0.012
+E2.common.layer7.brier,Table S20D,0.1878 (0.1638 to 0.2110),0.012
+E2.common.layer7.oe,Table S20D,0.78 (0.62 to 0.94),0.03
+E2.common.tabpfn.auc,Table S20D,0.689 (0.605 to 0.767),0.012
+E2.common.tabpfn.brier,Table S20D,0.1916 (0.1631 to 0.2192),0.012
+E2.common.tabpfn.oe,Table S20D,0.82 (0.66 to 0.99),0.03
+E2.common.kpi_network.auc,Table S20D,0.683 (0.603 to 0.755),0.012
+E2.common.kpi_network.brier,Table S20D,0.1988 (0.1742 to 0.2231),0.012
+E2.common.kpi_network.oe,Table S20D,0.74 (0.58 to 0.89),0.03
+E2.common.laya.auc,Table S20D,0.682 (0.599 to 0.757),0.012
+E2.common.laya.brier,Table S20D,0.1919 (0.1711 to 0.2137),0.012
+E2.common.laya.oe,Table S20D,0.76 (0.60 to 0.91),0.03
+E2.common_blast.dt.auc,Table S20D,0.640 (0.543 to 0.733),0.012
+E2.common_blast.dt.brier,Table S20D,0.2252 (0.2000 to 0.2504),0.012
+E2.common_blast.dt.oe,Table S20D,0.81 (0.65 to 0.98),0.03
+E2.common_blast.layer7.auc,Table S20D,0.640 (0.543 to 0.733),0.012
+E2.common_blast.layer7.brier,Table S20D,0.2252 (0.2000 to 0.2504),0.012
+E2.common_blast.layer7.oe,Table S20D,0.81 (0.65 to 0.98),0.03
+E2.common_blast.tabpfn.auc,Table S20D,0.634 (0.535 to 0.728),0.012
+E2.common_blast.tabpfn.brier,Table S20D,0.2318 (0.2037 to 0.2612),0.012
+E2.common_blast.tabpfn.oe,Table S20D,0.80 (0.64 to 0.97),0.03
+E2.common_blast.kpi_network.auc,Table S20D,0.614 (0.520 to 0.706),0.012
+E2.common_blast.kpi_network.brier,Table S20D,0.2408 (0.2141 to 0.2678),0.012
+E2.common_blast.kpi_network.oe,Table S20D,0.77 (0.61 to 0.93),0.03
+E2.common_blast.laya.auc,Table S20D,0.631 (0.530 to 0.728),0.012
+E2.common_blast.laya.brier,Table S20D,0.2262 (0.2042 to 0.2486),0.012
+E2.common_blast.laya.oe,Table S20D,0.83 (0.66 to 1.00),0.03
+E2.common_day56.dt.auc,Table S20D,0.603 (0.485 to 0.709),0.012
+E2.common_day56.dt.brier,Table S20D,0.2460 (0.2169 to 0.2774),0.012
+E2.common_day56.dt.oe,Table S20D,0.92 (0.71 to 1.12),0.03
+E2.common_day56.layer7.auc,Table S20D,0.603 (0.485 to 0.709),0.012
+E2.common_day56.layer7.brier,Table S20D,0.2460 (0.2169 to 0.2774),0.012
+E2.common_day56.layer7.oe,Table S20D,0.92 (0.71 to 1.12),0.03
+E2.common_day56.tabpfn.auc,Table S20D,0.591 (0.475 to 0.702),0.012
+E2.common_day56.tabpfn.brier,Table S20D,0.2573 (0.2243 to 0.2916),0.012
+E2.common_day56.tabpfn.oe,Table S20D,0.90 (0.69 to 1.10),0.03
+E2.common_day56.kpi_network.auc,Table S20D,0.571 (0.457 to 0.681),0.012
+E2.common_day56.kpi_network.brier,Table S20D,0.2593 (0.2258 to 0.2942),0.012
+E2.common_day56.kpi_network.oe,Table S20D,0.92 (0.70 to 1.12),0.03
+E2.common_day56.laya.auc,Table S20D,0.622 (0.504 to 0.736),0.012
+E2.common_day56.laya.brier,Table S20D,0.2429 (0.2162 to 0.2712),0.012
+E2.common_day56.laya.oe,Table S20D,0.98 (0.76 to 1.20),0.03
+RET.all.n,Table S24,234/64/223,0
+RET.all.auc,Table S24,0.702 (0.626 to 0.776),0.012
+RET.all.brier,Table S24,0.1895 (0.1590 to 0.2212),0.012
+RET.all.oe,Table S24,0.94 (0.75 to 1.14),0.03
+RET.no_fresh.n,Table S24,209/60/203,0
+RET.no_fresh.auc,Table S24,0.683 (0.605 to 0.755),0.012
+RET.no_fresh.brier,Table S24,0.2008 (0.1695 to 0.2333),0.012
+RET.no_fresh.oe,Table S24,0.95 (0.77 to 1.17),0.03
+RET.day56.n,Table S24,103/45/103,0
+RET.day56.auc,Table S24,0.603 (0.485 to 0.709),0.012
+RET.day56.brier,Table S24,0.2460 (0.2169 to 0.2774),0.012
+RET.day56.oe,Table S24,0.92 (0.71 to 1.12),0.03
+RET.day56_no_fresh.n,Table S24,91/41/91,0
+RET.day56_no_fresh.auc,Table S24,0.580 (0.462 to 0.702),0.012
+RET.day56_no_fresh.brier,Table S24,0.2527 (0.2194 to 0.2867),0.012
+RET.day56_no_fresh.oe,Table S24,0.93 (0.72 to 1.14),0.03
+RET.no_any.n,Table S24,198/58/192,0
+RET.no_any.auc,Table S24,0.679 (0.595 to 0.757),0.012
+RET.no_any.brier,Table S24,0.2046 (0.1711 to 0.2400),0.012
+RET.no_any.oe,Table S24,0.97 (0.76 to 1.17),0.03
+RET.day56_no_any.n,Table S24,88/40/88,0
+RET.day56_no_any.auc,Table S24,0.567 (0.444 to 0.685),0.012
+RET.day56_no_any.brier,Table S24,0.2568 (0.2251 to 0.2908),0.012
+RET.day56_no_any.oe,Table S24,0.93 (0.71 to 1.15),0.03
+RET.frozen_m0.auc,Table S24,0.620 (0.576 to 0.665),0.012
+RET.frozen_m0.brier,Table S24,0.2418 (0.2313 to 0.2521),0.012
+RET.frozen_m0.oe,Table S24,1.04 (0.96 to 1.13),0.03
+RET.frozen_m0_transfer.auc,Table S24,0.645 (0.599 to 0.693),0.012
+RET.frozen_m0_transfer.brier,Table S24,0.2354 (0.2226 to 0.2474),0.012
+RET.frozen_m0_transfer.oe,Table S24,1.00 (0.92 to 1.08),0.03
+RET.frozen.n,Table S24,534/268/462,0
+RS.all.n,Table S25A,234/64/223,0
+RS.all.dt.auc,Table S25A,0.642 (0.561 to 0.717),0.012
+RS.all.dt.brier,Table S25A,0.1905 (0.1622 to 0.2207),0.012
+RS.all.lr.auc,Table S25A,0.609 (0.524 to 0.689),0.012
+RS.all.lr.brier,Table S25A,0.1944 (0.1667 to 0.2229),0.012
+RS.all.lr.dauc,Table S25A,−0.034 (−0.087 to 0.017),0.012
+RS.all.lr.dbrier,Table S25A,0.0039 (−0.0012 to 0.0088),0.002
+RS.all.hgb.auc,Table S25A,0.609 (0.525 to 0.682),0.012
+RS.all.hgb.brier,Table S25A,0.1918 (0.1642 to 0.2207),0.012
+RS.all.hgb.dauc,Table S25A,−0.033 (−0.114 to 0.050),0.012
+RS.all.hgb.dbrier,Table S25A,0.0013 (−0.0072 to 0.0096),0.002
+RS.no_return.n,Table S25A,209/60/203,0
+RS.no_return.dt.auc,Table S25A,0.626 (0.544 to 0.703),0.012
+RS.no_return.dt.brier,Table S25A,0.1986 (0.1695 to 0.2294),0.012
+RS.no_return.lr.auc,Table S25A,0.597 (0.510 to 0.678),0.012
+RS.no_return.lr.brier,Table S25A,0.2017 (0.1743 to 0.2311),0.012
+RS.no_return.lr.dauc,Table S25A,−0.029 (−0.082 to 0.025),0.012
+RS.no_return.lr.dbrier,Table S25A,0.0032 (−0.0022 to 0.0085),0.002
+RS.no_return.hgb.auc,Table S25A,0.591 (0.505 to 0.672),0.012
+RS.no_return.hgb.brier,Table S25A,0.1993 (0.1718 to 0.2283),0.012
+RS.no_return.hgb.dauc,Table S25A,−0.035 (−0.122 to 0.052),0.012
+RS.no_return.hgb.dbrier,Table S25A,0.0008 (−0.0083 to 0.0096),0.002
+RS.no_donor.n,Table S25A,194/49/183,0
+RS.no_donor.dt.auc,Table S25A,0.626 (0.531 to 0.714),0.012
+RS.no_donor.dt.brier,Table S25A,0.1826 (0.1511 to 0.2153),0.012
+RS.no_donor.lr.auc,Table S25A,0.599 (0.502 to 0.687),0.012
+RS.no_donor.lr.brier,Table S25A,0.1856 (0.1543 to 0.2178),0.012
+RS.no_donor.lr.dauc,Table S25A,−0.027 (−0.088 to 0.028),0.012
+RS.no_donor.lr.dbrier,Table S25A,0.0030 (−0.0026 to 0.0086),0.002
+RS.no_donor.hgb.auc,Table S25A,0.650 (0.559 to 0.736),0.012
+RS.no_donor.hgb.brier,Table S25A,0.1783 (0.1471 to 0.2106),0.012
+RS.no_donor.hgb.dauc,Table S25A,0.023 (−0.068 to 0.118),0.012
+RS.no_donor.hgb.dbrier,Table S25A,−0.0043 (−0.0134 to 0.0044),0.002
+TS.all.n,Table S25B,234/64/223,0
+TS.all.raw.dt.auc,Table S25B,0.702 (0.626 to 0.776),0.012
+TS.all.raw.dt.brier,Table S25B,0.1895 (0.1590 to 0.2212),0.012
+TS.all.raw.lr.auc,Table S25B,0.730 (0.654 to 0.802),0.012
+TS.all.raw.lr.brier,Table S25B,0.1737 (0.1461 to 0.2020),0.012
+TS.all.raw.lr.dauc,Table S25B,0.028 (−0.023 to 0.083),0.012
+TS.all.raw.lr.dbrier,Table S25B,−0.0159 (−0.0364 to 0.0046),0.002
+TS.all.raw.hgb.auc,Table S25B,0.650 (0.572 to 0.727),0.012
+TS.all.raw.hgb.brier,Table S25B,0.1968 (0.1634 to 0.2320),0.012
+TS.all.raw.hgb.dauc,Table S25B,−0.052 (−0.124 to 0.020),0.012
+TS.all.raw.hgb.dbrier,Table S25B,0.0072 (−0.0187 to 0.0325),0.002
+TS.all.raw.tabpfn_local.auc,Table S25B,0.739 (0.667 to 0.806),0.012
+TS.all.raw.tabpfn_local.brier,Table S25B,0.1757 (0.1466 to 0.2050),0.012
+TS.all.raw.tabpfn_local.dauc,Table S25B,0.037 (−0.009 to 0.082),0.012
+TS.all.raw.tabpfn_local.dbrier,Table S25B,−0.0138 (−0.0334 to 0.0045),0.002
+TS.all.cal.dt.auc,Table S25B,0.702 (0.626 to 0.776),0.012
+TS.all.cal.dt.brier,Table S25B,0.1845 (0.1579 to 0.2112),0.012
+TS.all.cal.lr.auc,Table S25B,0.730 (0.654 to 0.802),0.012
+TS.all.cal.lr.brier,Table S25B,0.1750 (0.1480 to 0.2024),0.012
+TS.all.cal.lr.dauc,Table S25B,0.028 (−0.023 to 0.083),0.012
+TS.all.cal.lr.dbrier,Table S25B,−0.0095 (−0.0189 to 0.0005),0.002
+TS.all.cal.hgb.auc,Table S25B,0.650 (0.572 to 0.727),0.012
+TS.all.cal.hgb.brier,Table S25B,0.1887 (0.1619 to 0.2165),0.012
+TS.all.cal.hgb.dauc,Table S25B,−0.052 (−0.124 to 0.020),0.012
+TS.all.cal.hgb.dbrier,Table S25B,0.0043 (−0.0053 to 0.0138),0.002
+TS.all.cal.tabpfn_local.auc,Table S25B,0.739 (0.667 to 0.806),0.012
+TS.all.cal.tabpfn_local.brier,Table S25B,0.1753 (0.1481 to 0.2026),0.012
+TS.all.cal.tabpfn_local.dauc,Table S25B,0.037 (−0.009 to 0.082),0.012
+TS.all.cal.tabpfn_local.dbrier,Table S25B,−0.0091 (−0.0159 to −0.0014),0.002
+TS.blast.n,Table S25B,157/55/157,0
+TS.blast.raw.dt.auc,Table S25B,0.640 (0.543 to 0.733),0.012
+TS.blast.raw.dt.brier,Table S25B,0.2252 (0.2000 to 0.2504),0.012
+TS.blast.raw.lr.auc,Table S25B,0.697 (0.609 to 0.779),0.012
+TS.blast.raw.lr.brier,Table S25B,0.2079 (0.1798 to 0.2382),0.012
+TS.blast.raw.lr.dauc,Table S25B,0.057 (−0.031 to 0.150),0.012
+TS.blast.raw.lr.dbrier,Table S25B,−0.0172 (−0.0464 to 0.0104),0.002
+TS.blast.raw.hgb.auc,Table S25B,0.544 (0.449 to 0.641),0.012
+TS.blast.raw.hgb.brier,Table S25B,0.2456 (0.2073 to 0.2856),0.012
+TS.blast.raw.hgb.dauc,Table S25B,−0.096 (−0.206 to 0.007),0.012
+TS.blast.raw.hgb.dbrier,Table S25B,0.0205 (−0.0151 to 0.0576),0.002
+TS.blast.raw.tabpfn_local.auc,Table S25B,0.687 (0.599 to 0.774),0.012
+TS.blast.raw.tabpfn_local.brier,Table S25B,0.2129 (0.1844 to 0.2426),0.012
+TS.blast.raw.tabpfn_local.dauc,Table S25B,0.047 (−0.032 to 0.126),0.012
+TS.blast.raw.tabpfn_local.dbrier,Table S25B,−0.0123 (−0.0399 to 0.0142),0.002
+TS.blast.cal.dt.auc,Table S25B,0.640 (0.543 to 0.733),0.012
+TS.blast.cal.dt.brier,Table S25B,0.2243 (0.2009 to 0.2489),0.012
+TS.blast.cal.lr.auc,Table S25B,0.697 (0.609 to 0.779),0.012
+TS.blast.cal.lr.brier,Table S25B,0.2095 (0.1816 to 0.2396),0.012
+TS.blast.cal.lr.dauc,Table S25B,0.057 (−0.031 to 0.150),0.012
+TS.blast.cal.lr.dbrier,Table S25B,−0.0148 (−0.0289 to −0.0016),0.002
+TS.blast.cal.hgb.auc,Table S25B,0.544 (0.449 to 0.641),0.012
+TS.blast.cal.hgb.brier,Table S25B,0.2306 (0.1989 to 0.2634),0.012
+TS.blast.cal.hgb.dauc,Table S25B,−0.096 (−0.206 to 0.007),0.012
+TS.blast.cal.hgb.dbrier,Table S25B,0.0063 (−0.0049 to 0.0181),0.002
+TS.blast.cal.tabpfn_local.auc,Table S25B,0.687 (0.599 to 0.774),0.012
+TS.blast.cal.tabpfn_local.brier,Table S25B,0.2128 (0.1865 to 0.2403),0.012
+TS.blast.cal.tabpfn_local.dauc,Table S25B,0.047 (−0.032 to 0.126),0.012
+TS.blast.cal.tabpfn_local.dbrier,Table S25B,−0.0115 (−0.0216 to −0.0016),0.002
+TS.blast.sub.dt.auc,Table S25B,0.640 (0.543 to 0.733),0.012
+TS.blast.sub.dt.brier,Table S25B,0.2192 (0.1947 to 0.2445),0.012
+TS.blast.sub.lr.auc,Table S25B,0.697 (0.609 to 0.779),0.012
+TS.blast.sub.lr.brier,Table S25B,0.2125 (0.1883 to 0.2385),0.012
+TS.blast.sub.lr.dauc,Table S25B,0.057 (−0.031 to 0.150),0.012
+TS.blast.sub.lr.dbrier,Table S25B,−0.0067 (−0.0164 to 0.0023),0.002
+TS.blast.sub.hgb.auc,Table S25B,0.544 (0.449 to 0.641),0.012
+TS.blast.sub.hgb.brier,Table S25B,0.2267 (0.2016 to 0.2523),0.012
+TS.blast.sub.hgb.dauc,Table S25B,−0.096 (−0.206 to 0.007),0.012
+TS.blast.sub.hgb.dbrier,Table S25B,0.0075 (0.0008 to 0.0147),0.002
+TS.blast.sub.tabpfn_local.auc,Table S25B,0.687 (0.599 to 0.774),0.012
+TS.blast.sub.tabpfn_local.brier,Table S25B,0.2143 (0.1891 to 0.2400),0.012
+TS.blast.sub.tabpfn_local.dauc,Table S25B,0.047 (−0.032 to 0.126),0.012
+TS.blast.sub.tabpfn_local.dbrier,Table S25B,−0.0050 (−0.0126 to 0.0029),0.002
+TS.day56.n,Table S25B,103/45/103,0
+TS.day56.raw.dt.auc,Table S25B,0.603 (0.485 to 0.709),0.012
+TS.day56.raw.dt.brier,Table S25B,0.2460 (0.2169 to 0.2774),0.012
+TS.day56.raw.lr.auc,Table S25B,0.649 (0.539 to 0.756),0.012
+TS.day56.raw.lr.brier,Table S25B,0.2399 (0.2033 to 0.2763),0.012
+TS.day56.raw.lr.dauc,Table S25B,0.047 (−0.072 to 0.174),0.012
+TS.day56.raw.lr.dbrier,Table S25B,−0.0061 (−0.0477 to 0.0345),0.002
+TS.day56.raw.hgb.auc,Table S25B,0.548 (0.446 to 0.663),0.012
+TS.day56.raw.hgb.brier,Table S25B,0.2801 (0.2309 to 0.3259),0.012
+TS.day56.raw.hgb.dauc,Table S25B,−0.055 (−0.182 to 0.079),0.012
+TS.day56.raw.hgb.dbrier,Table S25B,0.0341 (−0.0166 to 0.0830),0.002
+TS.day56.raw.tabpfn_local.auc,Table S25B,0.636 (0.534 to 0.741),0.012
+TS.day56.raw.tabpfn_local.brier,Table S25B,0.2468 (0.2110 to 0.2808),0.012
+TS.day56.raw.tabpfn_local.dauc,Table S25B,0.033 (−0.082 to 0.150),0.012
+TS.day56.raw.tabpfn_local.dbrier,Table S25B,0.0007 (−0.0400 to 0.0405),0.002
+TS.day56.cal.dt.auc,Table S25B,0.603 (0.485 to 0.709),0.012
+TS.day56.cal.dt.brier,Table S25B,0.2529 (0.2214 to 0.2834),0.012
+TS.day56.cal.lr.auc,Table S25B,0.649 (0.539 to 0.756),0.012
+TS.day56.cal.lr.brier,Table S25B,0.2417 (0.2053 to 0.2768),0.012
+TS.day56.cal.lr.dauc,Table S25B,0.047 (−0.072 to 0.174),0.012
+TS.day56.cal.lr.dbrier,Table S25B,−0.0113 (−0.0299 to 0.0085),0.002
+TS.day56.cal.hgb.auc,Table S25B,0.548 (0.446 to 0.663),0.012
+TS.day56.cal.hgb.brier,Table S25B,0.2647 (0.2235 to 0.3031),0.012
+TS.day56.cal.hgb.dauc,Table S25B,−0.055 (−0.182 to 0.079),0.012
+TS.day56.cal.hgb.dbrier,Table S25B,0.0118 (−0.0030 to 0.0260),0.002
+TS.day56.cal.tabpfn_local.auc,Table S25B,0.636 (0.534 to 0.741),0.012
+TS.day56.cal.tabpfn_local.brier,Table S25B,0.2447 (0.2116 to 0.2767),0.012
+TS.day56.cal.tabpfn_local.dauc,Table S25B,0.033 (−0.082 to 0.150),0.012
+TS.day56.cal.tabpfn_local.dbrier,Table S25B,−0.0082 (−0.0215 to 0.0042),0.002
+TS.day56.sub.dt.auc,Table S25B,0.603 (0.485 to 0.709),0.012
+TS.day56.sub.dt.brier,Table S25B,0.2488 (0.2188 to 0.2786),0.012
+TS.day56.sub.lr.auc,Table S25B,0.649 (0.539 to 0.756),0.012
+TS.day56.sub.lr.brier,Table S25B,0.2404 (0.2095 to 0.2711),0.012
+TS.day56.sub.lr.dauc,Table S25B,0.047 (−0.072 to 0.174),0.012
+TS.day56.sub.lr.dbrier,Table S25B,−0.0084 (−0.0225 to 0.0058),0.002
+TS.day56.sub.hgb.auc,Table S25B,0.548 (0.446 to 0.663),0.012
+TS.day56.sub.hgb.brier,Table S25B,0.2534 (0.2224 to 0.2830),0.012
+TS.day56.sub.hgb.dauc,Table S25B,−0.055 (−0.182 to 0.079),0.012
+TS.day56.sub.hgb.dbrier,Table S25B,0.0047 (−0.0032 to 0.0126),0.002
+TS.day56.sub.tabpfn_local.auc,Table S25B,0.636 (0.534 to 0.741),0.012
+TS.day56.sub.tabpfn_local.brier,Table S25B,0.2436 (0.2124 to 0.2736),0.012
+TS.day56.sub.tabpfn_local.dauc,Table S25B,0.033 (−0.082 to 0.150),0.012
+TS.day56.sub.tabpfn_local.dbrier,Table S25B,−0.0051 (−0.0159 to 0.0052),0.002
+E1.prov.eligible,Table S26A,27 1610 44 1517 40,0
+E1.prov.common,Table S26A,26 1604 44 1511 40,0
+E1.prov.common_blast,Table S26A,17 1133 30 1073 29,0
+E1.prov.common_day56,Table S26A,16 951 23 897 25,0
+E1.prov.no_donor,Table S26A,12 1302 35 1230 28,0
+E2.prov.eligible,Table S26A,13 216 7 225 10,0
+E2.prov.common,Table S26A,13 214 7 223 10,0
+E2.prov.common_blast,Table S26A,10 141 4 148 6,0
+E2.prov.common_day56,Table S26A,8 93 3 95 5,0
+E2.prov.no_donor,Table S26A,9 174 5 185 8,0
+D.provenance,Table S26A,53 11 22 6,0
+SUB.lr.recorded.auc,Table S26E,0.716,0
+SUB.lr.recorded.brier,Table S26E,0.178,0
+SUB.lr.defaults.auc,Table S26E,0.713,0
+SUB.lr.defaults.dauc,Table S26E,−0.003 (−0.020 to 0.015),0.012
+SUB.lr.defaults.brier,Table S26E,0.181,0
+SUB.lr.defaults.change,Table S26E,1.68 19.25,0
+SUB.lr.age35.auc,Table S26E,0.709,0
+SUB.lr.age35.dauc,Table S26E,−0.007 (−0.024 to 0.010),0.012
+SUB.lr.age35.brier,Table S26E,0.181,0
+SUB.lr.age35.change,Table S26E,1.23 16.00,0
+SUB.gb.recorded.auc,Table S26E,0.658,0
+SUB.gb.recorded.brier,Table S26E,0.194,0
+SUB.gb.defaults.auc,Table S26E,0.633,0
+SUB.gb.defaults.dauc,Table S26E,−0.025 (−0.067 to 0.018),0.012
+SUB.gb.defaults.brier,Table S26E,0.196,0
+SUB.gb.defaults.change,Table S26E,3.71 39.30,0
+SUB.gb.age35.auc,Table S26E,0.607,0
+SUB.gb.age35.dauc,Table S26E,−0.051 (−0.104 to 0.003),0.012
+SUB.gb.age35.brier,Table S26E,0.198,0
+SUB.gb.age35.change,Table S26E,5.27 35.47,0
+SUB.lr.same20,Table S26E,1.40 7.24,0
+SUB.gb.same20,Table S26E,5.59 13.10,0
+S11.all.2023.n,Table S11,657 (191),0
+S11.all.2023.dt,Table S11,0.637 (0.591–0.680),0.012
+S11.all.2023.layer7,Table S11,0.623 (0.575–0.667),0.012
+S11.all.2023.tabpfn,Table S11,0.625 (0.579–0.670),0.012
+S11.all.2023.kpi_network,Table S11,0.630 (0.583–0.674),0.012
+S11.all.2023.laya,Table S11,0.613 (0.565–0.658),0.012
+S11.all.2024.n,Table S11,488 (136),0
+S11.all.2024.dt,Table S11,0.639 (0.588–0.690),0.012
+S11.all.2024.layer7,Table S11,0.631 (0.578–0.684),0.012
+S11.all.2024.tabpfn,Table S11,0.643 (0.591–0.693),0.012
+S11.all.2024.kpi_network,Table S11,0.652 (0.598–0.701),0.012
+S11.all.2024.laya,Table S11,0.629 (0.576–0.682),0.012
+S11.all.2025.n,Table S11,459 (111),0
+S11.all.2025.dt,Table S11,0.637 (0.580–0.690),0.012
+S11.all.2025.layer7,Table S11,0.615 (0.559–0.670),0.012
+S11.all.2025.tabpfn,Table S11,0.616 (0.558–0.673),0.012
+S11.all.2025.kpi_network,Table S11,0.630 (0.576–0.683),0.012
+S11.all.2025.laya,Table S11,0.609 (0.556–0.662),0.012
+S11.all.pooled.n,Table S11,"1,604 (438)",0
+S11.all.pooled.dt,Table S11,0.640 (0.612–0.668),0.012
+S11.all.pooled.layer7,Table S11,0.625 (0.595–0.655),0.012
+S11.all.pooled.tabpfn,Table S11,0.632 (0.602–0.660),0.012
+S11.all.pooled.kpi_network,Table S11,0.638 (0.609–0.668),0.012
+S11.all.pooled.laya,Table S11,0.618 (0.589–0.648),0.012
+S11.all.2026.n,Table S11,234 (64),0
+S11.all.2026.dt,Table S11,0.702 (0.622–0.771),0.012
+S11.all.2026.layer7,Table S11,0.699 (0.619–0.769),0.012
+S11.all.2026.tabpfn,Table S11,0.689 (0.605–0.763),0.012
+S11.all.2026.kpi_network,Table S11,0.683 (0.606–0.756),0.012
+S11.all.2026.laya,Table S11,0.682 (0.603–0.756),0.012
+S11.blast.2023.n,Table S11,488 (170),0
+S11.blast.2023.dt,Table S11,0.556 (0.503–0.605),0.012
+S11.blast.2023.layer7,Table S11,0.556 (0.503–0.605),0.012
+S11.blast.2023.tabpfn,Table S11,0.546 (0.496–0.597),0.012
+S11.blast.2023.kpi_network,Table S11,0.558 (0.505–0.607),0.012
+S11.blast.2023.laya,Table S11,0.543 (0.492–0.592),0.012
+S11.blast.2024.n,Table S11,335 (115),0
+S11.blast.2024.dt,Table S11,0.555 (0.492–0.618),0.012
+S11.blast.2024.layer7,Table S11,0.555 (0.492–0.618),0.012
+S11.blast.2024.tabpfn,Table S11,0.570 (0.510–0.630),0.012
+S11.blast.2024.kpi_network,Table S11,0.563 (0.497–0.628),0.012
+S11.blast.2024.laya,Table S11,0.532 (0.466–0.600),0.012
+S11.blast.2025.n,Table S11,310 (96),0
+S11.blast.2025.dt,Table S11,0.523 (0.456–0.585),0.012
+S11.blast.2025.layer7,Table S11,0.523 (0.456–0.585),0.012
+S11.blast.2025.tabpfn,Table S11,0.523 (0.455–0.590),0.012
+S11.blast.2025.kpi_network,Table S11,0.514 (0.445–0.581),0.012
+S11.blast.2025.laya,Table S11,0.488 (0.421–0.554),0.012
+S11.blast.pooled.n,Table S11,"1,133 (381)",0
+S11.blast.pooled.dt,Table S11,0.549 (0.514–0.584),0.012
+S11.blast.pooled.layer7,Table S11,0.549 (0.514–0.584),0.012
+S11.blast.pooled.tabpfn,Table S11,0.551 (0.518–0.586),0.012
+S11.blast.pooled.kpi_network,Table S11,0.550 (0.515–0.585),0.012
+S11.blast.pooled.laya,Table S11,0.528 (0.492–0.563),0.012
+S11.blast.2026.n,Table S11,157 (55),0
+S11.blast.2026.dt,Table S11,0.640 (0.548–0.728),0.012
+S11.blast.2026.layer7,Table S11,0.640 (0.548–0.728),0.012
+S11.blast.2026.tabpfn,Table S11,0.634 (0.540–0.724),0.012
+S11.blast.2026.kpi_network,Table S11,0.614 (0.521–0.706),0.012
+S11.blast.2026.laya,Table S11,0.631 (0.537–0.722),0.012
+S11.all.2023.layer7.delta,Table S11,−0.015 (−0.029 to −0.000),0.012
+S11.all.2023.tabpfn.delta,Table S11,−0.012 (−0.034 to +0.011),0.012
+S11.all.2023.kpi_network.delta,Table S11,−0.007 (−0.028 to +0.014),0.012
+S11.all.2023.laya.delta,Table S11,−0.024 (−0.058 to +0.008),0.012
+S11.all.2024.layer7.delta,Table S11,−0.008 (−0.025 to +0.012),0.012
+S11.all.2024.tabpfn.delta,Table S11,+0.004 (−0.019 to +0.027),0.012
+S11.all.2024.kpi_network.delta,Table S11,+0.013 (−0.016 to +0.042),0.012
+S11.all.2024.laya.delta,Table S11,−0.010 (−0.048 to +0.026),0.012
+S11.all.2025.layer7.delta,Table S11,−0.022 (−0.046 to +0.002),0.012
+S11.all.2025.tabpfn.delta,Table S11,−0.021 (−0.049 to +0.008),0.012
+S11.all.2025.kpi_network.delta,Table S11,−0.007 (−0.040 to +0.027),0.012
+S11.all.2025.laya.delta,Table S11,−0.028 (−0.071 to +0.020),0.012
+S11.all.pooled.layer7.delta,Table S11,−0.014 (−0.024 to −0.003),0.012
+S11.all.pooled.tabpfn.delta,Table S11,−0.008 (−0.022 to +0.006),0.012
+S11.all.pooled.kpi_network.delta,Table S11,−0.001 (−0.016 to +0.014),0.012
+S11.all.pooled.laya.delta,Table S11,−0.021 (−0.043 to −0.000),0.012
+S11.all.2026.layer7.delta,Table S11,−0.003 (−0.031 to +0.027),0.012
+S11.all.2026.tabpfn.delta,Table S11,−0.013 (−0.045 to +0.020),0.012
+S11.all.2026.kpi_network.delta,Table S11,−0.019 (−0.057 to +0.018),0.012
+S11.all.2026.laya.delta,Table S11,−0.020 (−0.069 to +0.030),0.012
+S11.blast.2023.tabpfn.delta,Table S11,−0.010 (−0.041 to +0.021),0.012
+S11.blast.2023.kpi_network.delta,Table S11,+0.001 (−0.025 to +0.028),0.012
+S11.blast.2023.laya.delta,Table S11,−0.013 (−0.056 to +0.028),0.012
+S11.blast.2024.tabpfn.delta,Table S11,+0.016 (−0.018 to +0.048),0.012
+S11.blast.2024.kpi_network.delta,Table S11,+0.009 (−0.025 to +0.044),0.012
+S11.blast.2024.laya.delta,Table S11,−0.022 (−0.068 to +0.024),0.012
+S11.blast.2025.tabpfn.delta,Table S11,+0.000 (−0.033 to +0.034),0.012
+S11.blast.2025.kpi_network.delta,Table S11,−0.009 (−0.047 to +0.029),0.012
+S11.blast.2025.laya.delta,Table S11,−0.035 (−0.090 to +0.020),0.012
+S11.blast.pooled.tabpfn.delta,Table S11,+0.001 (−0.017 to +0.020),0.012
+S11.blast.pooled.kpi_network.delta,Table S11,+0.001 (−0.018 to +0.019),0.012
+S11.blast.pooled.laya.delta,Table S11,−0.022 (−0.048 to +0.005),0.012
+S11.blast.2026.tabpfn.delta,Table S11,−0.006 (−0.045 to +0.035),0.012
+S11.blast.2026.kpi_network.delta,Table S11,−0.026 (−0.068 to +0.016),0.012
+S11.blast.2026.laya.delta,Table S11,−0.009 (−0.067 to +0.051),0.012
+S11.all.pooled.dt,Table 4,0.640 (0.612–0.668),0.012
+S11.blast.pooled.dt,Table 4,0.549 (0.514–0.584),0.012
+S11.all.2026.dt,Table 4,0.702 (0.622–0.771),0.012
+S11.blast.2026.dt,Table 4,0.640 (0.548–0.728),0.012
+S11.all.pooled.layer7,Table 4,0.625 (0.595–0.655),0.012
+S11.blast.pooled.layer7,Table 4,0.549 (0.514–0.584),0.012
+S11.all.2026.layer7,Table 4,0.699 (0.619–0.769),0.012
+S11.blast.2026.layer7,Table 4,0.640 (0.548–0.728),0.012
+S11.all.pooled.tabpfn,Table 4,0.632 (0.602–0.660),0.012
+S11.blast.pooled.tabpfn,Table 4,0.551 (0.518–0.586),0.012
+S11.all.2026.tabpfn,Table 4,0.689 (0.605–0.763),0.012
+S11.blast.2026.tabpfn,Table 4,0.634 (0.540–0.724),0.012
+S11.all.pooled.kpi_network,Table 4,0.638 (0.609–0.668),0.012
+S11.blast.pooled.kpi_network,Table 4,0.550 (0.515–0.585),0.012
+S11.all.2026.kpi_network,Table 4,0.683 (0.606–0.756),0.012
+S11.blast.2026.kpi_network,Table 4,0.614 (0.521–0.706),0.012
+S11.all.pooled.laya,Table 4,0.618 (0.589–0.648),0.012
+S11.blast.pooled.laya,Table 4,0.528 (0.492–0.563),0.012
+S11.all.2026.laya,Table 4,0.682 (0.603–0.756),0.012
+S11.blast.2026.laya,Table 4,0.631 (0.537–0.722),0.012
+INT.dt.year_range,Table 4,0.99–1.02,0
+INT.dt.2026,Table 4,1.12,0
+INT.laya.retro,Table 4,1.07,0
+INT.dt.brier,"Table S12, note",0.2252 ; 0.2186,0
+INT.laya.2026,Table 4,1.23,0
+CAL.all.2023.dt,Table S12,657 ; 0.291 ; 0.355 ; 0.82 ; 0.2182 ; 0.10,0
+CAL.all.2023.layer7,Table S12,657 ; 0.291 ; 0.415 ; 0.70 ; 0.2218 ; 0.52,0
+CAL.all.2023.tabpfn,Table S12,657 ; 0.291 ; 0.367 ; 0.79 ; 0.2082 ; 0.52,0
+CAL.all.2023.kpi_network,Table S12,657 ; 0.291 ; 0.440 ; 0.66 ; 0.2264 ; 0.62,0
+CAL.all.2023.laya,Table S12,657 ; 0.291 ; 0.425 ; 0.68 ; 0.2204 ; 0.69,0
+CAL.all.2023.laya_intercept,Table S12,657 ; 0.291 ; 0.286 ; 1.02 ; 0.1998 ; 0.69,0
+CAL.all.2024.dt,Table S12,488 ; 0.279 ; 0.324 ; 0.86 ; 0.2144 ; 0.09,0
+CAL.all.2024.layer7,Table S12,488 ; 0.279 ; 0.391 ; 0.71 ; 0.2151 ; 0.48,0
+CAL.all.2024.tabpfn,Table S12,488 ; 0.279 ; 0.335 ; 0.83 ; 0.2002 ; 0.44,0
+CAL.all.2024.kpi_network,Table S12,488 ; 0.279 ; 0.419 ; 0.67 ; 0.2149 ; 0.70,0
+CAL.all.2024.laya,Table S12,488 ; 0.279 ; 0.407 ; 0.68 ; 0.2112 ; 0.81,0
+CAL.all.2024.laya_intercept,Table S12,488 ; 0.279 ; 0.272 ; 1.02 ; 0.1930 ; 0.81,0
+CAL.all.2025.dt,Table S12,459 ; 0.242 ; 0.287 ; 0.84 ; 0.1982 ; 0.10,0
+CAL.all.2025.layer7,Table S12,459 ; 0.242 ; 0.359 ; 0.67 ; 0.2023 ; 0.49,0
+CAL.all.2025.tabpfn,Table S12,459 ; 0.242 ; 0.309 ; 0.78 ; 0.1906 ; 0.40,0
+CAL.all.2025.kpi_network,Table S12,459 ; 0.242 ; 0.377 ; 0.64 ; 0.2052 ; 0.57,0
+CAL.all.2025.laya,Table S12,459 ; 0.242 ; 0.377 ; 0.64 ; 0.2028 ; 0.63,0
+CAL.all.2025.laya_intercept,Table S12,459 ; 0.242 ; 0.254 ; 0.95 ; 0.1813 ; 0.63,0
+CAL.all.pooled.dt,Table S12,"1,604 ; 0.273 ; 0.326 ; 0.84 ; 0.2113 ; 0.10",0
+CAL.all.pooled.layer7,Table S12,"1,604 ; 0.273 ; 0.392 ; 0.70 ; 0.2142 ; 0.51",0
+CAL.all.pooled.tabpfn,Table S12,"1,604 ; 0.273 ; 0.340 ; 0.80 ; 0.2007 ; 0.47",0
+CAL.all.pooled.kpi_network,Table S12,"1,604 ; 0.273 ; 0.416 ; 0.66 ; 0.2168 ; 0.64",0
+CAL.all.pooled.laya,Table S12,"1,604 ; 0.273 ; 0.406 ; 0.67 ; 0.2126 ; 0.72",0
+CAL.all.pooled.laya_intercept,Table S12,"1,604 ; 0.273 ; 0.273 ; 1.00 ; 0.1925 ; 0.72",0
+CAL.all.2026.dt,Table S12,234 ; 0.274 ; 0.289 ; 0.94 ; 0.1895 ; 0.11,0
+CAL.all.2026.layer7,Table S12,234 ; 0.274 ; 0.350 ; 0.78 ; 0.1878 ; 0.78,0
+CAL.all.2026.tabpfn,Table S12,234 ; 0.274 ; 0.332 ; 0.82 ; 0.1916 ; 0.54,0
+CAL.all.2026.kpi_network,Table S12,234 ; 0.274 ; 0.370 ; 0.74 ; 0.1988 ; 0.69,0
+CAL.all.2026.laya,Table S12,234 ; 0.274 ; 0.359 ; 0.76 ; 0.1919 ; 0.89,0
+CAL.all.2026.laya_intercept,Table S12,234 ; 0.274 ; 0.237 ; 1.15 ; 0.1841 ; 0.89,0
+CAL.blast.2023.dt,Table S12,488 ; 0.348 ; 0.476 ; 0.73 ; 0.2502 ; 0.38,0
+CAL.blast.2023.layer7,Table S12,488 ; 0.348 ; 0.476 ; 0.73 ; 0.2502 ; 0.38,0
+CAL.blast.2023.tabpfn,Table S12,488 ; 0.348 ; 0.433 ; 0.80 ; 0.2382 ; 0.37,0
+CAL.blast.2023.kpi_network,Table S12,488 ; 0.348 ; 0.503 ; 0.69 ; 0.2576 ; 0.41,0
+CAL.blast.2023.laya,Table S12,488 ; 0.348 ; 0.470 ; 0.74 ; 0.2451 ; 0.42,0
+CAL.blast.2023.laya_intercept,Table S12,488 ; 0.348 ; 0.321 ; 1.08 ; 0.2285 ; 0.42,0
+CAL.blast.2024.dt,Table S12,335 ; 0.343 ; 0.472 ; 0.73 ; 0.2496 ; 0.37,0
+CAL.blast.2024.layer7,Table S12,335 ; 0.343 ; 0.472 ; 0.73 ; 0.2496 ; 0.37,0
+CAL.blast.2024.tabpfn,Table S12,335 ; 0.343 ; 0.419 ; 0.82 ; 0.2325 ; 0.50,0
+CAL.blast.2024.kpi_network,Table S12,335 ; 0.343 ; 0.495 ; 0.69 ; 0.2565 ; 0.34,0
+CAL.blast.2024.laya,Table S12,335 ; 0.343 ; 0.466 ; 0.74 ; 0.2483 ; 0.26,0
+CAL.blast.2024.laya_intercept,Table S12,335 ; 0.343 ; 0.318 ; 1.08 ; 0.2304 ; 0.26,0
+CAL.blast.2025.dt,Table S12,310 ; 0.310 ; 0.425 ; 0.73 ; 0.2450 ; 0.14,0
+CAL.blast.2025.layer7,Table S12,310 ; 0.310 ; 0.425 ; 0.73 ; 0.2450 ; 0.14,0
+CAL.blast.2025.tabpfn,Table S12,310 ; 0.310 ; 0.383 ; 0.81 ; 0.2329 ; 0.09,0
+CAL.blast.2025.kpi_network,Table S12,310 ; 0.310 ; 0.455 ; 0.68 ; 0.2550 ; 0.11,0
+CAL.blast.2025.laya,Table S12,310 ; 0.310 ; 0.437 ; 0.71 ; 0.2472 ; 0.02,0
+CAL.blast.2025.laya_intercept,Table S12,310 ; 0.310 ; 0.300 ; 1.03 ; 0.2259 ; 0.02,0
+CAL.blast.pooled.dt,Table S12,"1,133 ; 0.336 ; 0.461 ; 0.73 ; 0.2486 ; 0.32",0
+CAL.blast.pooled.layer7,Table S12,"1,133 ; 0.336 ; 0.461 ; 0.73 ; 0.2486 ; 0.32",0
+CAL.blast.pooled.tabpfn,Table S12,"1,133 ; 0.336 ; 0.415 ; 0.81 ; 0.2351 ; 0.34",0
+CAL.blast.pooled.kpi_network,Table S12,"1,133 ; 0.336 ; 0.488 ; 0.69 ; 0.2566 ; 0.31",0
+CAL.blast.pooled.laya,Table S12,"1,133 ; 0.336 ; 0.460 ; 0.73 ; 0.2466 ; 0.27",0
+CAL.blast.pooled.laya_intercept,Table S12,"1,133 ; 0.336 ; 0.315 ; 1.07 ; 0.2284 ; 0.27",0
+CAL.blast.2026.dt,Table S12,157 ; 0.350 ; 0.431 ; 0.81 ; 0.2252 ; 0.67,0
+CAL.blast.2026.layer7,Table S12,157 ; 0.350 ; 0.431 ; 0.81 ; 0.2252 ; 0.67,0
+CAL.blast.2026.tabpfn,Table S12,157 ; 0.350 ; 0.437 ; 0.80 ; 0.2318 ; 0.51,0
+CAL.blast.2026.kpi_network,Table S12,157 ; 0.350 ; 0.456 ; 0.77 ; 0.2408 ; 0.46,0
+CAL.blast.2026.laya,Table S12,157 ; 0.350 ; 0.422 ; 0.83 ; 0.2262 ; 0.67,0
+CAL.blast.2026.laya_intercept,Table S12,157 ; 0.350 ; 0.284 ; 1.23 ; 0.2227 ; 0.67,0
+CAL.loyo_laya.2023,Table S12C,659 (191) ; −0.6636 ; 0.425 ; 0.285 ; 0.290 ; 0.68 ; 1.02 ; 0.2200 ; 0.1994,0
+CAL.loyo_laya.2024,Table S12C,488 (136) ; −0.6650 ; 0.407 ; 0.272 ; 0.279 ; 0.68 ; 1.03 ; 0.2112 ; 0.1930,0
+CAL.loyo_laya.2025,Table S12C,460 (111) ; −0.6349 ; 0.377 ; 0.253 ; 0.241 ; 0.64 ; 0.95 ; 0.2027 ; 0.1810,0
+CAL.loyo_laya.all,Table S12C,1607 (438) ; −0.6535 ; 0.406 ; 0.273 ; 0.273 ; 0.67 ; 1.00 ; 0.2124 ; 0.1922,0
+CAL.loyo_dt.2023,Table S12C,491 (171) ; −0.5697 ; 0.475 ; 0.350 ; 0.348 ; 0.73 ; 1.00 ; 0.2499 ; 0.2314,0
+CAL.loyo_dt.2024,Table S12C,335 (115) ; −0.5673 ; 0.472 ; 0.347 ; 0.343 ; 0.73 ; 0.99 ; 0.2496 ; 0.2313,0
+CAL.loyo_dt.2025,Table S12C,310 (96) ; −0.5816 ; 0.425 ; 0.303 ; 0.310 ; 0.73 ; 1.02 ; 0.2450 ; 0.2273,0
+CAL.loyo_dt.all,Table S12C,1136 (382) ; −0.5732 ; 0.461 ; 0.336 ; 0.336 ; 0.73 ; 1.00 ; 0.2485 ; 0.2302,0
+S8.dt.auc,Table S8A,0.761 (0.629–0.878),0.012
+S8.dt.brier,Table S8A,0.213,0
+S8.dt.means,Table S8B,53.0 44.1 +8.9,0
+S8.layer7.auc,Table S8A,0.761 (0.639–0.875),0.012
+S8.layer7.brier,Table S8A,0.215,0
+S8.layer7.means,Table S8B,53.5 44.1 +9.4,0
+S8.sim_transfer.auc,Table S8A,0.746 (0.617–0.866),0.012
+S8.sim_transfer.brier,Table S8A,0.242,0
+S8.sim_transfer.means,Table S8B,62.5 44.1 +18.4,0
+S8.layers1_4.auc,Table S8A,0.739 (0.606–0.847),0.012
+S8.layers1_4.brier,Table S8A,0.245,0
+S8.layers1_4.means,Table S8B,63.1 44.8 +18.3,0
+S8.kat.auc,Table S8A,0.735 (0.597–0.855),0.012
+S8.kat.brier,Table S8A,0.211,0
+S8.kat.means,Table S8B,46.3 44.1 +2.3,0
+S8.diffusion.auc,Table S8A,0.470 (0.316–0.619),0.012
+S8.diffusion.brier,Table S8A,0.260,0
+S8.diffusion.means,Table S8B,37.7 44.1 -6.3,0
+S8.graph.auc,Table S8A,0.727 (0.591–0.850),0.012
+S8.graph.brier,Table S8A,0.263,0
+S8.graph.means,Table S8B,65.3 44.1 +21.2,0
+S8.bayes.auc,Table S8A,0.741 (0.601–0.852),0.012
+S8.bayes.brier,Table S8A,0.213,0
+S8.bayes.means,Table S8B,51.1 44.1 +7.0,0
+S8.retrieval_dt.auc,Table S8A,0.754 (0.625–0.873),0.012
+S8.retrieval_dt.brier,Table S8A,0.214,0
+S8.retrieval_dt.means,Table S8B,54.9 44.1 +10.9,0
+AD.pooled_minus_within,"Abstract; Results, Discrimination",0.079 (0.056–0.103),0.012
+AD.ece,"Results, Discrimination",calibration error of 0.101,0
+AD.slope,"Results, Discrimination",calibration slope of 0.56,0
+BA.mean,"Results, Disagreement",−2.4 ; −3.2 ; −1.7,0
+BA.limits,"Results, Disagreement",−26.1 ; +21.3,0
+BA.percentile_limits,"Results, Disagreement",−23.6 ; +25.5,0
+BA.median_abs,"Results, Disagreement",5.8,0
+BA.center_range,"Results, Disagreement",−5.7 ; +1.1,0
+BA.slope_A,"Results, Disagreement",+0.13,0
+BA.slope_B,"Results, Disagreement",−0.35,0
+BA.outcome_effect,"Results, Disagreement",0.2 ; 0.79,0
+DIS.brier_dt,"Results, Disagreement",0.232 ; 0.258,0
+DIS.brier_tabpfn,"Results, Disagreement",0.234 ; 0.263,0
+DEP.correlations,"Results, Disagreement","0.80, 0.79 ; 0.64",0
+DEP.effective_number,"Results, Disagreement",1.42,0
+AD.zero_width_intervals,"Results, Disagreement",513 ; 73,0
+BAND.n,"Results, Center shift",462,0
+BAND.high.A,"Results, Center shift",48.5 ; 97,0
+BAND.high.B,"Results, Center shift",73.2 ; 306,0
+BAND.high.C,"Results, Center shift",25.6 ; 39,0
+BAND.high.D,"Results, Center shift",65.0 ; 20,0
+BAND.high.mean_range,"Results, Center shift",63 ; 69,0
+BAND.low.p,"Results, Center shift",0.002,0
+BAND.lr_chi2,"Results, Center shift",75.6,0
+AD.rate_range,"Results, Center shift",26.4 ; 70.1,0
+AD.mean_dt_range,"Results, Center shift",43.1 ; 64.0,0
+VAR.tau2,"Results, Center shift",0.72,0
+VAR.icc,"Results, Center shift",0.18,0
+VAR.tau2_adjusted,"Results, Center shift",0.56,0
+VAR.reduction_percent,"Results, Center shift",22,0
+VAR.dt_within,"Results, Center shift",0.021,0
+VAR.mcfadden,"Results, Center shift",0.082 ; 0.033 ; 0.086,0
+VAR.auc_center_rate,"Results, Center shift",0.678,0
+VAR.auc_center_intercept,"Results, Center shift",0.673,0
+VAR.brier_C,"Results, Center shift",0.257 ; 0.206,0
+VAR.brier_A,"Results, Center shift",0.264 ; 0.263,0
+VAR.slope_range,"Results, Center shift",0.14–0.56,0
+VAR.binomial_n_B,"Results, Center shift",70,0
+VAR.binomial_n_A,"Results, Center shift",226,0
+VAR.binomial_n_C,"Results, Center shift",458,0
+AD.age35_B,"Results, Orchestration",364 ; 412,0
+AD.defaults,"Table S26, note",1026 ; 1026 ; 1026,0
+STAGE.zygotes.rho,"Results, Stage forecasts",0.961 (0.927 – 0.977),0.012
+STAGE.zygotes.coverage,"Results, Stage forecasts",88%,0
+STAGE.blastocysts.rho,"Results, Stage forecasts",0.704 (0.521 – 0.837),0.012
+STAGE.blastocysts.coverage,"Results, Stage forecasts",97%,0
+STAGE.good.rho,"Results, Stage forecasts",0.732 (0.572 – 0.842),0.012
+STAGE.good.coverage,"Results, Stage forecasts",98%,0
+STAGE.zygotes.rho_mii,"Results, Stage forecasts",ρ = 0.962,0
+STAGE_E.zygotes.error,"Results, Stage forecasts",1.1 ; 1.0,0
+STAGE_E.blastocysts.error,"Results, Stage forecasts",1.6 ; 1.4,0
+STAGE_E.zygotes.width,"Results, Stage forecasts",4.3 ; 6.1,0
+STAGE_E.blastocysts.width,"Results, Stage forecasts",6.0 ; 7.1,0
+STAGE_E.zygotes.coverage,"Results, Stage forecasts",97%,0
+STAGE_E.blastocysts.coverage,"Results, Stage forecasts",97%,0
+EUPLOID.n,"Results, Stage forecasts",73 ; 35 ; 57 ; 16 ; 6,0
+EUPLOID.auc,"Results, Stage forecasts",0.712 ; 0.555 ; 0.839,0.012
+EUPLOID.brier,"Results, Stage forecasts",0.184,0
+EUPLOID.rates,"Results, Stage forecasts",61.2 ; 78.1,0
+EUPLOID.age_error,"Results, Stage forecasts",17.3,0
+SPC.FR.rate,"Results, Process control",513 646 0.794 0.761 0.824,0
+SPC.FR.change,"Results, Process control",+2.0,0
+SPC.FR.dispersion,"Results, Process control",2.33,0
+SPC.FR.rho,"Results, Process control",0.138,0
+SPC.BlR.rate,"Results, Process control",288 521 0.553 0.510 0.595,0
+SPC.BlR.change,"Results, Process control",+3.1,0
+SPC.BlR.dispersion,"Results, Process control",2.44,0
+SPC.BlR.rho,"Results, Process control",0.191,0
+SPC.MIIR.rate,"Results, Process control",652 829 0.786 0.757 0.813,0
+SPC.MIIR.change,"Results, Process control",+2.8,0
+SPC.MIIR.dispersion,"Results, Process control",2.17,0
+SPC.MIIR.rho,"Results, Process control",0.095,0
+SPC.watch,"Results, Process control",17 watch,0
+SPC.alert,"Results, Process control",0,0
+SPC.FR.watch,"Results, Process control",6,0
+SPC.BlR.watch,"Results, Process control",6,0
+SPC.MIIR.watch,"Results, Process control",5,0
+SPC.watch_in_window,"Results, Process control",11,0
+SPC.FR.ewma_outside,"Results, Process control",0,0
+SPC.BlR.ewma_outside,"Results, Process control",0,0
+SPC.MIIR.ewma_outside,"Results, Process control",0,0
+SPC.cycles,"Methods; Results, Process control",102 ; 62,0
+STAGE.zygotes.totals,"Results, Process control",437.5 ; 493 ; 113%,0
+STAGE.blastocysts.totals,"Results, Process control",281.0 ; 268 ; 95%,0
+STAGE.good.totals,"Results, Process control",183.0 ; 219 ; 120%,0
+CRITIC.detection,"Results, Process control; Table S21",47 ; 48 ; 97.9 ; 89.1 ; 99.6,0
+E1.ectopic_auc,"Results, Center E",0.641,0
+RET.returning,"Results, Center E",25 ; 20,0
+E1.amh_bmi.auc,"Results, Center E",0.637,0
+E2.amh_bmi.auc,"Results, Center E",0.694,0
+E1.no_donor.auc,"Results, Center E",0.646,0
+E2.no_donor.auc,"Results, Center E",0.680,0
+INT.laya.year_range,"Results, Center E",0.95 – 1.03,0
+INT.laya.2026_all,"Results, Center E",1.15,0
+INT.dt.brier,"Results, Center E",0.225 ; 0.219,0
+STAGE_E.zygotes.ratio_range,"Results, Center E",107 – 111,0
+STAGE_E.blastocysts.ratio_range,"Results, Center E",72 – 82,0
+STAGE_E.good.ratio_range,"Results, Center E",47–58,0
+E1.ectopic,"Methods, Data sources",5 ; 439,0
+E.both_periods,"Methods, Data sources",21,0
+E1.delivery,"Discussion, Limitations",300 ; 439,0
+E2.delivery,"Discussion, Limitations",2 ; 65,0

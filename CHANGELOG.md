@@ -4,6 +4,23 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- `reviewer_kit/`: 24 synthetic scenarios, two reference exports of release 7.1
+  and a verifier.
+- `article_statistics/`: code that recalculates the statistics of manuscript
+  CSBJ-D-26-01200 (R1), with a value-by-value comparison with the article. No
+  patient-level data are included.
+
+### Corrected — documentation
+- The description of the graph layer (L6) referred to an earlier research graph
+  of 1,172 protocols. The model of releases 7.0 and 7.1 was built on 16,056
+  development cycles with the 18 KAT predictors; `README.md`,
+  `models/GAT_method_description.md`, `models/README.md` and
+  `docs/architecture.md` now describe it. The entry for 7.0.0 below is kept as
+  written. The model itself has not changed.
+- Validation tables agree with the article and include the evaluation of 7.1 at
+  center E.
+
 ### Changed — local narrator
 - Default MedGemma narrator is now **MedGemma 2** (`medgemma2:26b`, MoE with
   ~4B active parameters; needs Ollama 0.40.20 or later) instead of

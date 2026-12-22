@@ -41,7 +41,7 @@ FORTUNE+KPI продолжает работать, но в L7 как свиде�
 
 | Файл | Описание |
 |---|---|
-| `gnn_ivf_model.pt` | Graph Transformer, граф 1 172 протоколов, вес ансамбля с KAT |
+| `gnn_ivf_model.pt` | Graph Transformer, граф 16 056 циклов разработки, 18 признаков KAT |
 
 Методика: `GAT_method_description.md`.
 

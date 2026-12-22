@@ -26,3 +26,6 @@
 # Keep generated/vendored files out of language statistics.
 docs/reference/*.html linguist-documentation
 analytics/*.ipynb     linguist-documentation
+
+# Checksums of the synthetic scenarios are verified byte by byte.
+reviewer_kit/*.csv -text

@@ -1,0 +1,6 @@
+# Versions of the author run (Python 3.10). Later versions run as well, but the gradient-boosting and
+# resampling results can then differ in the last digit.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2

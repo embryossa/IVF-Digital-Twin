@@ -1,0 +1,25 @@
+patient_id,scenario
+SYN-01,"consultation, young, high reserve"
+SYN-02,"consultation, median profile"
+SYN-03,"consultation, reduced reserve"
+SYN-04,"consultation, poor prognosis"
+SYN-05,"after retrieval, follicles known"
+SYN-06,"after retrieval, MII known"
+SYN-07,"after retrieval, few oocytes"
+SYN-08,"after retrieval, high response"
+SYN-09,after fertilisation
+SYN-10,"after fertilisation, second attempt"
+SYN-11,"after fertilisation, single zygote"
+SYN-12,fertilisation failure (0 zygotes)
+SYN-13,"blastocyst stage, good yield"
+SYN-14,"blastocyst stage, one good"
+SYN-15,"blastocyst stage, no good-quality"
+SYN-16,zero blastocysts recorded (actual transfer stage unknown)
+SYN-17,"no blastocyst, advanced age"
+SYN-18,"blastocyst stage, excellent yield"
+SYN-19,"PGT-A, one euploid"
+SYN-20,"PGT-A, no euploid"
+SYN-21,donor sperm
+SYN-22,testicular sperm (NOA)
+SYN-23,"obesity, follicles only"
+SYN-24,"fourth attempt, blastocyst stage"

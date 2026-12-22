@@ -131,21 +131,24 @@ and shows interaction only, not clinical performance. To run it offline, open
 
 ## Validation results
 
-Reported for the 7.0 model layers:
+Model layers (release 7.0). *Held-out* values come from the development data of each layer. *Four-center*
+values come from 1,026 retrospective cycles of centers A–D scored at oocyte retrieval; the AUC is the mean of
+the center-specific AUCs weighted by the number of cycles.
 
 | Layer | Component | Metric | Value |
 |---|---|---|---|
 | L1 | Stochastic pipeline (7.0) | Spearman ρ (oocyte count) | 0.73 |
 | L1 | Stochastic pipeline (7.0) | Spearman ρ (blastocyst count) | 0.41 |
-| L5 | CSDI Hybrid v3 | AUC | 0.661 |
-| L5 | CSDI Hybrid v3 | Brier | 0.209 |
+| L3 | KAT (KAN + FT-Transformer), 1,606 held-out cycles | AUC / Brier | 0.820 (0.798–0.840) / 0.163 |
+| L3 | KAT, four-center | AUC / Brier | 0.562 (0.524–0.599) / 0.242 |
+| L5 | CSDI Hybrid v3, 1,520 held-out cycles | AUC / Brier | 0.661 (0.632–0.689) / 0.206 |
+| L5 | CSDI Hybrid v3, four-center | AUC / Brier | 0.499 (0.462–0.537) / 0.250 |
 | L5 | CSDI Hybrid v3 | ECE | 0.029 |
 | L5 | CSDI Hybrid v3 | Prevalence bias | −0.1 pp |
-| L6 | GAT alone | AUC-ROC | 0.632 |
-| L3+L6 | GAT + KAT ensemble | AUC-ROC | 0.658–0.665 |
-| L3+L6 | GAT + KAT ensemble | Brier | ~0.229 |
-| — | Overall pregnancy prediction (7.0) | AUC | 0.63 |
-| — | Overall pregnancy prediction (7.0) | Brier | 0.22 |
+| L6 | GAT, 200 held-out cycles | AUC / Brier | 0.786 (0.723–0.850) / 0.187 |
+| L6 | GAT, 451 cycles of centers A and D | AUC / Brier | 0.527 (0.471–0.581) / 0.294 |
+| L7 | Combined estimate, four-center | AUC / Brier | 0.561 (0.523–0.598) / 0.242 |
+| L7 | Combined estimate, four centers pooled | AUC | 0.640 (0.606–0.674) |
 
 7.1 refits and checks:
 
@@ -158,21 +161,41 @@ Reported for the 7.0 model layers:
 | KAT interpolated calibration | protocols_15k | Same fit as the step calibrator (Brier within 0.0001, log loss within 0.0004); plateaus and jumps removed |
 | KAT after the FT-Transformer encoding fix | 1,606 validation rows of protocols_15k | Brier 0.1594, ECE 0.0279 |
 
-The 7.1 figures are re-evaluations on the development cohorts, **not
-independent external validation**. The combined 7.1 stack has not yet been
-externally validated.
+The figures in this table are re-evaluations on the development cohorts, **not
+independent external validation**.
 
-**Reading these honestly.** An AUC around 0.63–0.66 is typical of IVF outcome
-prediction and reflects a genuine ceiling: much of the variance in whether a
+Evaluation of the complete 7.1 stack, without local training:
+
+| Center and data | Transfers / pregnancies | AUC (95% CI) |
+|---|---|---|
+| D, prospectively followed transfers, rescored retrospectively | 59 / 26 | 0.761 (0.629–0.876) |
+| E, fresh transfers 2023–2025 | 1,604 / 438 | 0.640 (0.612–0.668) |
+| E, 2023–2025, at least one blastocyst | 1,133 / 381 | 0.549 (0.514–0.584) |
+| E, fresh transfers 2026 | 234 / 64 | 0.702 (0.622–0.771) |
+| E, 2026, at least one blastocyst | 157 / 55 | 0.640 (0.548–0.728) |
+
+Center E took no part in development or calibration. The model overpredicted
+pregnancy there: in transfers with a blastocyst the observed-to-expected ratio
+was 0.73 in 2023–2025 and 0.81 in 2026. Absolute probabilities therefore need a
+check, and where necessary an intercept adjustment, at each new center. The code
+for these statistics and a comparison with the values of the article are in
+[`article_statistics`](article_statistics); synthetic scenarios for checking the
+software are in [`reviewer_kit`](reviewer_kit).
+
+**Reading these honestly.** AUCs of about 0.55–0.70 on data from other centers are
+typical of IVF outcome prediction. Pooled values are higher than within-center values
+because pregnancy rates differ between centers. The level reflects a genuine ceiling: much of the variance in whether a
 transfer implants is not captured by any pre-transfer variable currently
-measured. The contribution here is not discrimination — it is calibration,
-distributional output, and explicit uncertainty attribution. A well-calibrated
+measured. The contribution here is not discrimination — it is distributional
+output, explicit uncertainty attribution, and calibration that can be checked and
+adjusted at each center. A well-calibrated
 40% that knows when it is unreliable is more useful in counselling than a
 sharper number that does not.
 
 CSDI Hybrid v3 was trained on 15,193 cycles with a 3-way split
 (85% diffusion / 7.5% LightGBM / 7.5% conformal calibration). The GAT graph
-holds 1,172 clinical protocols. Cluster centroids derive from 1,556 cycles.
+holds 16,056 development cycles; outcome labels of the 1,606 held-out cycles were
+not used in training. Cluster centroids derive from 1,556 cycles.
 
 ---
 
@@ -200,7 +223,7 @@ Optional:       follicles at puncture · OCC · MII · 2PN · blastocysts · goo
      applicability check → consistency check of L1
                           │
  L6  GAT graph attention transformer
-     patient-similarity graph · 1,172 protocols
+     cycle-similarity graph · 16,056 development cycles
                           │
  L7  BEFE — Bayesian Evidence Fusion Engine
      prior (L1) → evidence (L3·L6) → posterior, on scenarios with a transfer
@@ -332,9 +355,10 @@ Bernoulli observations.
 <details>
 <summary><b>L6 — GAT graph attention transformer</b></summary>
 
-Formalizes "I have seen patients like this before." 1,172 clinical protocols
-as nodes; edges weighted by cosine similarity in the 18-dimensional feature
-space. For each new patient the k = 10 nearest neighbours are retrieved and
+Formalizes "I have seen patients like this before." The 16,056
+development cycles are the nodes, described by the 18 KAT predictors; the KAT
+probability itself is not a node feature. Edges are weighted by cosine
+similarity (threshold 0.72, up to six neighbours per node). For each new patient the k = 10 nearest neighbours are retrieved and
 attention propagates across the subgraph. In 7.1 the feature contract was
 checked row by row against training, and the k-NN graph is exact and
 deterministic for ties.

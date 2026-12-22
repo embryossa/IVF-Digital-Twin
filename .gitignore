@@ -26,6 +26,13 @@ clinic_config.json
 *.xls
 *.csv
 !data/sample/sample_patients.csv
+# Synthetic scenarios and aggregate comparison tables; no patient-level data.
+!reviewer_kit/*.csv
+!article_statistics/article_values.csv
+!article_statistics/author_report/comparison.csv
+article_statistics/*_tables/
+article_statistics/*report/
+!article_statistics/author_report/
 
 # Everything the pipeline writes: prediction logs, batch outputs, LLM caches.
 # These carry patient-identifying values (ФИО in OPU_table_filled_*.xlsx and
